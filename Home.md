@@ -26,15 +26,3 @@ Programın veritabanı bağlantısı test etmek/görüntülemek için kullanıld
 ### Kurulum
 
 Yukarıda belirtilen gereklilikler kurulduktan sonra 'main.py' dosyasını herhangi bir komut penceresinde çalıştırabilirsiniz.
-
-### Uygulamadan Fotoğraflar
-![](photos/giris.PNG)
-Giriş ekranı.
-![](photos/kayit.PNG)
-Kayıt olma ekranı.
-![](photos/olaydüzenle.PNG)
-Etkinliği düzenleme ekranı.
-![](photos/ornek.PNG)
-Gelecek tarihe eklenmiş etkinlik ekranı.
-![](photos/genel.PNG)
-Yakın tarihe eklenmiş etkinlik ekranı.
